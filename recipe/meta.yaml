@@ -1,5 +1,5 @@
 {% set name = "ipsurv" %}
-{% set version = "1.3.2" %}
+{% set version = "1.3.3" %}
 {% set python_min = "3.6" %}
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/ipsurv-{{ version }}.tar.gz
-  sha256: f18441a5e62b8ec29ef139373f832fad0b279c62693776d33a1ce5af9b362424
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/ipsurv-{{ version }}.tar.gz
+  sha256: ba5012c97d34973cda5a8f9910dd3e1d1743ba9fcd76230e974e764bb5f5cc6c
 
 build:
   number: 0
